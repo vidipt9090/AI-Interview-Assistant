@@ -1,0 +1,46 @@
+# Core
+fastapi==0.111.0
+uvicorn==0.30.1
+streamlit==1.36.0
+python-dotenv==1.0.1
+pydantic==2.7.4
+httpx==0.27.0
+
+# LLM & Fine-tuning
+openai==1.35.0
+google-generativeai==0.8.3
+transformers==4.42.4
+peft==0.11.1
+bitsandbytes==0.43.1
+accelerate==0.32.1
+datasets==2.20.0
+trl==0.9.4
+torch==2.3.1
+sentencepiece==0.2.0
+tokenizers==0.19.1
+
+# Vector DB
+chromadb
+sentence-transformers==3.0.1
+
+# Database
+sqlalchemy==2.0.31
+aiosqlite==0.20.0
+
+# Evaluation
+rouge-score==0.1.2
+nltk==3.8.1
+sacrebleu==2.4.2
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+matplotlib
+seaborn==0.13.2
+
+# Utilities
+tqdm==4.66.4
+loguru==0.7.2
+pyyaml==6.0.1
+rich==13.7.1
+
+setuptools 

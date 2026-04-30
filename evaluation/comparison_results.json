@@ -1,0 +1,132 @@
+{
+  "summary": {
+    "baseline": {
+      "n_samples": 5,
+      "avg_rouge1": 0.2007,
+      "avg_rouge2": 0.0455,
+      "avg_rougeL": 0.1224,
+      "avg_response_length": 303.4
+    },
+    "prompt_engineered": {
+      "n_samples": 5,
+      "avg_rouge1": 0.21,
+      "avg_rouge2": 0.0595,
+      "avg_rougeL": 0.1298,
+      "avg_response_length": 309.6
+    },
+    "finetuned": {
+      "n_samples": 5,
+      "avg_rouge1": 0.2028,
+      "avg_rouge2": 0.0393,
+      "avg_rougeL": 0.1362,
+      "avg_response_length": 151.4
+    }
+  },
+  "detailed": [
+    {
+      "mode": "baseline",
+      "rouge1": 0.1525,
+      "rouge2": 0.0114,
+      "rougeL": 0.0847,
+      "response_length": 300
+    },
+    {
+      "mode": "baseline",
+      "rouge1": 0.2133,
+      "rouge2": 0.058,
+      "rougeL": 0.1499,
+      "response_length": 278
+    },
+    {
+      "mode": "baseline",
+      "rouge1": 0.2581,
+      "rouge2": 0.0599,
+      "rougeL": 0.1489,
+      "response_length": 303
+    },
+    {
+      "mode": "baseline",
+      "rouge1": 0.2143,
+      "rouge2": 0.0769,
+      "rougeL": 0.1378,
+      "response_length": 330
+    },
+    {
+      "mode": "baseline",
+      "rouge1": 0.1653,
+      "rouge2": 0.0214,
+      "rougeL": 0.0907,
+      "response_length": 306
+    },
+    {
+      "mode": "prompt_engineered",
+      "rouge1": 0.2051,
+      "rouge2": 0.0287,
+      "rougeL": 0.0969,
+      "response_length": 290
+    },
+    {
+      "mode": "prompt_engineered",
+      "rouge1": 0.2394,
+      "rouge2": 0.0749,
+      "rougeL": 0.1489,
+      "response_length": 307
+    },
+    {
+      "mode": "prompt_engineered",
+      "rouge1": 0.2433,
+      "rouge2": 0.0733,
+      "rougeL": 0.1363,
+      "response_length": 317
+    },
+    {
+      "mode": "prompt_engineered",
+      "rouge1": 0.2222,
+      "rouge2": 0.0935,
+      "rougeL": 0.1809,
+      "response_length": 331
+    },
+    {
+      "mode": "prompt_engineered",
+      "rouge1": 0.1398,
+      "rouge2": 0.027,
+      "rougeL": 0.086,
+      "response_length": 303
+    },
+    {
+      "mode": "finetuned",
+      "rouge1": 0.1899,
+      "rouge2": 0.0565,
+      "rougeL": 0.1341,
+      "response_length": 126
+    },
+    {
+      "mode": "finetuned",
+      "rouge1": 0.2337,
+      "rouge2": 0.0415,
+      "rougeL": 0.1512,
+      "response_length": 248
+    },
+    {
+      "mode": "finetuned",
+      "rouge1": 0.2667,
+      "rouge2": 0.0602,
+      "rougeL": 0.1778,
+      "response_length": 46
+    },
+    {
+      "mode": "finetuned",
+      "rouge1": 0.1843,
+      "rouge2": 0.0381,
+      "rougeL": 0.1247,
+      "response_length": 301
+    },
+    {
+      "mode": "finetuned",
+      "rouge1": 0.1395,
+      "rouge2": 0.0,
+      "rougeL": 0.093,
+      "response_length": 36
+    }
+  ]
+}
